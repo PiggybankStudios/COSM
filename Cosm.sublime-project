@@ -5,9 +5,9 @@
 			"name": "Root",
 			"path": ".",
 			"folder_exclude_patterns": [
-				"_build",
-				"_data",
-				"_traces",
+				"build",
+				"data",
+				"traces",
 				"core",
 				"third_party",
 				"pig_build",
